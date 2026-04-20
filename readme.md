@@ -123,7 +123,7 @@ Open: `http://localhost:5173`
 
 ## 👨‍💻 Developed By
 
-**Puru Bhatt**
+**Namee Jain**
 
 For Tredence Internship Submission.
 
